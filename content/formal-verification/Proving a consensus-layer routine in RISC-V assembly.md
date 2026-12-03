@@ -19,6 +19,12 @@ Source: [strawmap.org](https://strawmap.org/), 27 November 2026 revision.
 
 The same approach is being factored into [LeanAsm](https://github.com/NyxFoundation/LeanAsm), a reusable Lean 4 foundation for typed RV64 and x86-64 assembly, intended for `cl-asm` and its siblings. The v0 proofs in this repository still use `riscv-zkvm` as the proof frontend.
 
+The diagram below shows how the pieces fit together. In Lean, a `List Instr` program is assembled from verified macros and proved, as `program_spec` (`cpsTripleWithin`), to implement the function `transition` on the RV64IM model from riscv-zkvm: it returns within 175 steps and preserves disjoint memory. `transition` is a direct translation of the justification-finalization rules, with helpers such as `EpochAtSlot`.
+
+The same instruction bytes also run as a ZisK zkVM guest; ELF generation, loading, and the zkVM wrapper are checked by tests, not proved, and the official Python reference is related to `transition` by review and comparison tests rather than a machine-checked proof.
+
+![Overview of cl-asm: a Lean specification (`transition`, EpochAtSlot) and a 175-instruction `List Instr` program meet in the proved `program_spec` / `cpsTripleWithin` contract, stated over the riscv-zkvm RV64IM machine model from evm-asm. Below a tested-not-proved boundary, the same bytes go through ELF generation, loading, and a ZisK wrapper to run as a ZisK zkVM guest.](cl-asm-overview.png)
+
 # How the RISC-V is modeled
 
 In the pinned model, a program is a list of real RV64 instructions. This is real code from [`RiscvZkvm/Rv64/Program.lean`](https://github.com/Verified-zkEVM/riscv-zkvm/blob/afcbc45e1c74c2d296e032b5606dd977a304e8ad/RiscvZkvm/Rv64/Program.lean):
