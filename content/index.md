@@ -22,6 +22,8 @@ Shouki Tsuda is a software and security engineer based in Tokyo. He builds and v
   Blockchain and backend development.
 - **[Ethereum Foundation](https://ethereum.foundation)** — Grantee, 2025–
   Research on VOLE-based zero-knowledge proofs.
+- **[Ethereum Foundation](https://ethereum.foundation)** — Sponsorship, 2025
+  Organised [zk Tokyo Core Program](https://github.com/zk-tokyo/core-program-2025), a six-week education program on zero-knowledge proofs (28 June–6 September 2025, about 15 students; USD 10,000).
 - **Independent** — 2024–
   Applied R&D turning cryptographic theory into working software.
 
@@ -74,6 +76,7 @@ Shouki Tsuda is a software and security engineer based in Tokyo. He builds and v
 
 - Founder and Representative Director of [Merkle Japan](https://merklejapan.eth.limo/), a general incorporated association established in October 2026; co-hosted the Resilient Networking Hub (libp2p Hub) at Devcon 8.
 - Organised Advanced Cryptography Program (ACP) 2026, part of the cryptography and blockchain study group at the University of Tokyo.
+- Organised [zk Tokyo Core Program](https://github.com/zk-tokyo/core-program-2025) (2025), a six-week education program on zero-knowledge proofs (about 15 students).
 - Founded [Bitpickers](https://kyutech-bc.connpass.com/), a blockchain research community in Japan.
 - Organised [Progcrypto Camp](https://luma.com/1rg8psb1) (2024), a four-day cryptography camp for Ethereum developers.
 
