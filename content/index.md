@@ -23,7 +23,7 @@ Shouki Tsuda is a software and security engineer based in Tokyo. He builds and v
 - **[Ethereum Foundation](https://ethereum.foundation)** — Grantee, 2025–
   Research on VOLE-based zero-knowledge proofs.
 - **[Ethereum Foundation](https://ethereum.foundation)** — Sponsorship, 2025
-  Organised [zk Tokyo Core Program](https://github.com/zk-tokyo/core-program-2025), a six-week education program on zero-knowledge proofs (28 June–6 September 2025, about 15 students; USD 10,000).
+  Organised [zk Tokyo Core Program](https://github.com/zk-tokyo/core-program-2025), a six-week education program on zero-knowledge proofs (28 June–6 September 2025, about 15 students).
 - **Independent** — 2024–
   Applied R&D turning cryptographic theory into working software.
 
