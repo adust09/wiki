@@ -93,6 +93,7 @@ const config: QuartzConfig = {
       Plugin.Assets(),
       Plugin.Static(),
       Plugin.NotFoundPage(),
+      Plugin.AIBundle(), // machine-readable bundle for the x402-gated /ai Pages Function (functions/ai.ts)
     ],
   },
 }

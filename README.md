@@ -9,6 +9,12 @@ Quartz v4 features a from-the-ground rewrite focusing on end-user extensibility 
 
 [Join the Discord Community](https://discord.gg/cRFFHYye7t)
 
+## AI endpoint (`/ai`)
+
+This site exposes one machine-friendly, x402-monetized JSON index of the wiki at `GET /ai`.
+All human-facing pages stay public and free. See [`AI_ENDPOINT.md`](./AI_ENDPOINT.md) for the
+endpoint contract, required environment bindings, and testnet-first rollout steps.
+
 ## Sponsors
 
 <p align="center">
