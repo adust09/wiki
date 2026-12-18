@@ -1,6 +1,6 @@
 ---
 title: Shouki Tsuda
-date: 2026-11-18
+date: 2026-12-18
 aliases:
   - cv
 ---
@@ -52,16 +52,18 @@ Shouki Tsuda is a software and security engineer based in Tokyo. He builds and v
   - [hs-libp2p](https://github.com/adust09/hs-libp2p): author and maintainer of a Haskell implementation of libp2p, a peer-to-peer networking stack, with more than 1,400 tests and compatibility tests against other implementations, developed with outside contributors.
   - [libp2p-fv](https://github.com/NyxFoundation/libp2p-fv) and [p2p-asm](https://github.com/NyxFoundation/p2p-asm): verification of Ethereum's message propagation protocol, and a verified peer-to-peer networking implementation.
 - **Ethereum's encoding scheme (SSZ)**: [nyx-ssz](https://github.com/NyxFoundation/nyx-ssz) (a verified Rust implementation) and [bend-ssz](https://github.com/adust09/bend-ssz) (an implementation in a parallel programming language).
+- [leanFAEST](https://github.com/NyxFoundation/leanFAEST): a prototype that checks a quantum-resistant signature scheme (FAEST) inside a zero-knowledge proving system (leanVM), with a measured proof of one complete signature verification. Experimental; not independently reviewed.
 - **Curation**: [awesome-vole](https://github.com/adust09/awesome-vole), a curated list of VOLE (vector oblivious linear evaluation) research and implementations.
 
 ## Writing
 
 - A book on cryptography for computing on private data (in progress).
-- [Mastering Ethereum, 2nd edition, Japanese translation](https://adust09.github.io/ethereumbook-develop-jp/) ([repository](https://github.com/adust09/ethereumbook-develop-jp)), co-translated with Yukishige Nakajo and Wataru Shinohara.
+- [Mastering Ethereum, 2nd edition, Japanese translation](https://ethereumbook-develop-jp.shoukitsuda.workers.dev/) ([repository](https://github.com/adust09/ethereumbook-develop-jp)), co-translated with Yukishige Nakajo and Wataru Shinohara.
 
 ## Talks
 
-- Ethereum's post-quantum readiness, [BSAQ 2026](https://bgin-global.org/events/20261130-bsaq2026) (University of Tokyo IIS and BGIN), University of Tokyo, Tokyo, November 2026 (upcoming)
+- Guest practitioner lecture, "Post-quantum migration and formal verification in Ethereum", undergraduate course "Blockchain", Kindai University, Osaka, December 2026
+- Ethereum's current post-quantum status, a proposal on migrating participants in Ethereum's consensus layer, and a panel on evaluation criteria, [BSAQ 2026](https://bgin-global.org/events/20261130-bsaq2026) (University of Tokyo IIS and BGIN), University of Tokyo Komaba Research Campus, Tokyo, 30 November 2026
 - [Building Resilient Ethereum: Networking, PQ Security & Verified Consensus](https://cfp.devcon.org/devcon8/talk/ER8EHM/), Resilient Networking Hub workshop with Manu Sheel Gupta, Devcon 8, Mumbai, 2026
 - [hs-libp2p: A Haskell Implementation of the libp2p Stack](https://cfp.devcon.org/devcon8/talk/MJ7SP9/), Lightning Talk, Devcon 8, Mumbai, 2026
 - [CL Client in Lean: Implementing a CL client in Lean with Rust FFI](https://www.youtube.com/watch?v=WCghlOzlaCE&list=PLBMi27NTohJc&t=8780s), session lead in the joint formal verification session, [Ethereum Foundation Fast Finality Workshop](https://consensus.ethereum.foundation/cambridge/) and FV Workshop, Jesus College, Cambridge, 2026
@@ -74,6 +76,7 @@ Shouki Tsuda is a software and security engineer based in Tokyo. He builds and v
 
 ## Community
 
+- Served on the organizing committee of the [Post-Quantum Cryptography for Blockchains Workshop (PQC4B)](https://ssresearch26.umbc.edu/call-for-papers/pqc-workshop/), co-located with SSR 2026, Baltimore, December 2026 (organised by BGIN).
 - Founder and Representative Director of [Merkle Japan](https://merklejapan.eth.limo/), a general incorporated association established in October 2026; co-hosted the Resilient Networking Hub (libp2p Hub) at Devcon 8.
 - Organised Advanced Cryptography Program (ACP) 2026, part of the cryptography and blockchain study group at the University of Tokyo.
 - Organised [zk Tokyo Core Program](https://github.com/zk-tokyo/core-program-2025) (2025), a six-week education program on zero-knowledge proofs (about 15 students).
